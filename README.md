@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Viktor</h1>
 <h2 align="center">
   <strong>
-    Full-Stack dev from Bulgaria
+    Full-Stack Developer
   </strong>
 </h2>
 <p align="center">
