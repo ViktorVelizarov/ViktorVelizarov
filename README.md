@@ -24,8 +24,6 @@ The easiest way to reach me: [viktor.velizarov1@gmail.com](mailto:viktor.velizar
 
 ## 📈 GitHub Stats
 
-![Viktor's GitHub stats](https://github-readme-stats.vercel.app/api?username=viktorvelizarov&show_icons=true&theme=github_dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=viktorvelizarov&layout=compact&theme=github_dark)
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=viktorvelizarov&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak"/>
 </p>
